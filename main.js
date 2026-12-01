@@ -115,7 +115,7 @@
 
   /* ---- Social quick-link placeholders (replace # with real URLs) ---- */
   var socials = {
-    line: "https://line.me/",
+    line: "https://line.me/R/ti/p/@yaomovement",
     fb: "https://www.facebook.com/",
     ig: "https://www.instagram.com/"
   };
