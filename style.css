@@ -731,3 +731,26 @@ ul { list-style: none; }
 @media (max-width: 768px) {
   .knowledge { padding: 72px 0; }
 }
+
+/* ===== Q&A.docx content update ===== */
+.stat-num-text {display:block;font-family:var(--ff-zh);font-weight:700;font-size:clamp(1.35rem,2.4vw,2rem);color:var(--green);min-height:2.8rem}
+.program-intro {color:var(--gray);margin-top:12px;max-width:760px}
+.pricing-intro {color:var(--gray-d);margin-top:12px}
+.pricing-subheading {font-size:1.5rem;margin:42px 0 22px;padding-left:14px;border-left:4px solid var(--green);color:var(--black)}
+.pricing-grid + .pricing-subheading {margin-top:58px}
+.pricing-footnote {color:var(--gray-d);margin-top:24px;font-size:.95rem}
+.booking-panel {max-width:900px;margin:auto;padding:40px;border:1px solid var(--line);border-radius:var(--r);background:var(--black-2);text-align:center}
+.booking-panel h3 {font-size:1.45rem;margin-bottom:16px}
+.booking-panel p {color:var(--gray);margin-bottom:18px}
+.booking-panel a:not(.btn){color:var(--green-l);text-decoration:underline}
+.booking-panel .btn {margin-top:8px}
+.booking-card {display:flex;flex-direction:column;gap:18px}
+.booking-card h3 {font-size:1.5rem}
+.booking-card p {color:var(--gray-d)}
+.booking-card .booking-id {font-size:1.15rem;color:var(--black)}
+.booking-card .booking-disclaimer {font-size:.85rem}
+.contact-list a {color:var(--green-l);text-decoration:underline}
+.faq-section {background:var(--white)}
+.faq-grid {grid-template-columns:repeat(2,minmax(0,1fr))}
+.faq-cta {margin-top:34px;text-align:center}
+@media (max-width:768px){.faq-grid {grid-template-columns:1fr}.booking-panel{padding:28px 20px}.pricing-subheading{margin-top:32px}}
