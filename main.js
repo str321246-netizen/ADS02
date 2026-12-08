@@ -2,6 +2,14 @@
 (function () {
   "use strict";
 
+  /* Hero photo: preserve current photo until the replacement asset is uploaded. */
+  var heroPhoto = new Image();
+  heroPhoto.onload = function () {
+    var target = document.querySelector(".hero-bg");
+    if (target) target.style.backgroundImage = 'url("./images/hero-team.webp")';
+  };
+  heroPhoto.src = "./images/hero-team.webp";
+
   /* ---- Mobile nav toggle ---- */
   var toggle = document.getElementById("navToggle");
   var links = document.getElementById("navLinks");
