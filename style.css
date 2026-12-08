@@ -756,3 +756,7 @@ ul { list-style: none; }
 .faq-grid {grid-template-columns:repeat(2,minmax(0,1fr))}
 .faq-cta {margin-top:34px;text-align:center}
 @media (max-width:768px){.faq-grid {grid-template-columns:1fr}.booking-panel{padding:28px 20px}.pricing-subheading{margin-top:32px}}
+
+/* 2026-12-08：照片更新與知識專欄暫時留白 */
+.knowledge-empty {min-height:220px}
+@media (max-width:768px){.knowledge-empty{min-height:110px}}
